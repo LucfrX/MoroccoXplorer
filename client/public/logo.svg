@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MoroccoXplorer">
+  <defs>
+    <linearGradient id="mx-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C1272D" />
+      <stop offset="1" stop-color="#006233" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="30" fill="url(#mx-g)" />
+  <circle cx="32" cy="32" r="22" fill="rgba(0,0,0,0.18)" stroke="#D4AF37" stroke-width="2" />
+
+  <!-- 8-point Moroccan star -->
+  <polygon
+    fill="none"
+    stroke="#D4AF37"
+    stroke-width="2.8"
+    stroke-linejoin="round"
+    points="60,32 47,26 52,12 38,17 32,4 26,17 12,12 17,26 4,32 17,38 12,52 26,47 32,60 38,47 52,52 47,38"
+  />
+
+  <!-- Center emblem -->
+  <circle cx="32" cy="32" r="10" fill="#006233" stroke="#D4AF37" stroke-width="2" />
+  <polygon
+    fill="#C1272D"
+    points="32,22 35,32 32,42 29,32"
+  />
+</svg>
+
